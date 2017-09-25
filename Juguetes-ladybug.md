@@ -1,0 +1,5 @@
+Para saber cuales son los mejores [juguetes ladybug](http://prodigiosalady.com/), tienes que saber cuáles son los temas y situaciones que se presentan en la serie, en donde los protagonistas son 2 estudiantes de secundaria llamados Marinette y Adrien, estos tienen capacidades y pasatiempos muy distintos a los de sus amigos.
+
+Su vida secreta es muy importante, porque son superhéroes. Por un lado, Marinette puede transformarse en una heroína muy reconocida en la ciudad llamada Ladybug, mientras que Adrien puede convertirse en Chat Noir.
+
+Su misión es proteger a todos los ciudadanos de parís, porque es aquí en donde se desarrolla la serie, deben protegerlos de los peligros y la maldad que usualmente desarrolla el Supervillano Lepidóptero, este tiene la intención de arrebatar los prodigios de estos dos superhéroes, es decir, obtener sus miraculous para tener mayor fuerza.
